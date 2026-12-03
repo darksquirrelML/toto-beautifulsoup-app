@@ -8,3 +8,5 @@ supabase
 requests
 beautifulsoup4
 tensorflowjs
+altair==6.3.0
+packaging==26.3
